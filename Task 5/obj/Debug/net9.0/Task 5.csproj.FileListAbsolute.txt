@@ -1,0 +1,14 @@
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\bin\Debug\net9.0\Task 5.exe
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\bin\Debug\net9.0\Task 5.deps.json
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\bin\Debug\net9.0\Task 5.runtimeconfig.json
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\bin\Debug\net9.0\Task 5.dll
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\bin\Debug\net9.0\Task 5.pdb
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.GeneratedMSBuildEditorConfig.editorconfig
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.AssemblyInfoInputs.cache
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.AssemblyInfo.cs
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.csproj.CoreCompileInputs.cache
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.dll
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\refint\Task 5.dll
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.pdb
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\Task 5.genruntimeconfig.cache
+E:\BIT\Third_Year\Fifth_Semester\Application Development\code\Week 5\Task 5\obj\Debug\net9.0\ref\Task 5.dll
